@@ -1,0 +1,156 @@
+Patient_ID,Patient_Name,Age,Gender,City,Department,Diagnosis,Admission_Type,Length_of_Stay_Days,Medical_Cost,Insurance_Type,Readmission_Within_30_Days,Age Group
+P1001,Diya Rao,66,Male,Pune,General Medicine,Diabetes,Emergency,9,21729.26,Public,No,65-100
+P1002,Priya Kulkarni,66,Female,Nashik,Neurology,Healthy,Emergency,11,40211.44,Self-pay,No,65-100
+P1003,Arjun Singh,85,Female,Wardha,Cardiology,Healthy,Emergency,4,31198.93,Self-pay,No,65-100
+P1004,Diya Mehta,70,Male,Wardha,Neurology,Hypertension,Scheduled,13,8803.13,Public,No,65-100
+P1005,Vivaan Shah,29,Male,Nashik,Pediatrics,Arthritis,Outpatient,11,4289.55,Public,No,18-35
+P1006,Aditya Khan,10,Female,Mumbai,Orthopedics,Diabetes,Emergency,14,33895.75,Public,No,0-18
+P1007,Karan Rao,45,Male,Aurangabad,Dermatology,Diabetes,Scheduled,5,3279.69,Self-pay,No,35-50
+P1008,Karan Rao,83,Male,Nashik,Pediatrics,Asthma,Emergency,12,16973.11,Private,No,65-100
+P1009,Aditya Patel,88,Male,Mumbai,Orthopedics,Diabetes,Outpatient,8,69304.64,Private,No,65-100
+P1010,Ishaan Kulkarni,45,Male,Nashik,Pediatrics,Migraine,Outpatient,3,67706.53,Private,No,35-50
+P1011,Aditya Desai,22,Female,Pune,General Medicine,Healthy,Outpatient,3,70557.27,Private,No,18-35
+P1012,Anaya Khan,4,Female,Mumbai,Orthopedics,Arthritis,Outpatient,9,31153.82,Private,No,0-18
+P1013,Neha Mehta,13,Female,Nagpur,Cardiology,Flu,Scheduled,5,84716.82,Private,Yes,0-18
+P1014,Arjun Singh,50,Male,Aurangabad,Orthopedics,Migraine,Outpatient,2,57023.16,Self-pay,Yes,35-50
+P1015,Aditya Kulkarni,50,Male,Wardha,General Medicine,Hypertension,Emergency,7,13283.46,Private,No,35-50
+P1016,Sara Sharma,34,Female,Wardha,Neurology,Hypertension,Outpatient,10,14937.69,Self-pay,No,18-35
+P1017,Diya Joshi,28,Female,Nagpur,General Medicine,Diabetes,Outpatient,5,66304.42,Private,No,18-35
+P1018,Tara Shah,75,Female,Pune,Pediatrics,Diabetes,Outpatient,15,17670.26,Self-pay,Yes,65-100
+P1019,Tara Singh,42,Male,Nashik,Pediatrics,Flu,Scheduled,12,48931.87,Private,No,35-50
+P1020,Isha Mehta,73,Male,Aurangabad,Neurology,Flu,Outpatient,8,94230.91,Public,No,65-100
+P1021,Anaya Rao,87,Female,Pune,General Medicine,Flu,Scheduled,15,1874.71,Private,No,65-100
+P1022,Karan Desai,29,Female,Aurangabad,Cardiology,Arthritis,Emergency,7,3050.21,Public,No,18-35
+P1023,Diya Khan,19,Male,Wardha,Neurology,Migraine,Outpatient,3,94353.41,Public,No,18-35
+P1024,Arjun Singh,86,Female,Mumbai,Orthopedics,Arthritis,Emergency,1,56163.73,Public,No,65-100
+P1025,Priya Rao,58,Male,Wardha,Orthopedics,Asthma,Emergency,15,13366.08,Public,Yes,50-65
+P1026,Neha Patel,27,Female,Aurangabad,Orthopedics,Arthritis,Scheduled,15,85397.76,Public,No,18-35
+P1027,Meera Kulkarni,56,Female,Pune,Cardiology,Flu,Emergency,12,83815.56,Self-pay,Yes,50-65
+P1028,Sara Shah,47,Male,Pune,Neurology,Flu,Outpatient,2,51634.74,Public,No,35-50
+P1029,Aditya Patel,82,Other,Nagpur,Cardiology,Other,Scheduled,5,59637.55,Public,No,65-100
+P1030,Karan Mehta,24,Female,Aurangabad,Pediatrics,Hypertension,Emergency,1,49272.695,Private,No,18-35
+P1031,Dev Rao,90,Female,Pune,Orthopedics,Flu,Outpatient,1,6223.59,Public,No,65-100
+P1032,Meera Khan,85,Female,Nagpur,Pediatrics,Asthma,Scheduled,4,57092.07,Private,No,65-100
+P1033,Arjun Desai,17,Female,Pune,Pediatrics,Flu,Emergency,9,29059.61,Private,No,0-18
+P1034,Dev Desai,15,Female,Nagpur,Dermatology,Migraine,Outpatient,1,63548.57,Self-pay,No,0-18
+P1035,Diya Kulkarni,48,Female,Nagpur,Pediatrics,Healthy,Scheduled,15,49272.695,Private,No,35-50
+P1036,Neha Patel,5,Female,Pune,Pediatrics,Asthma,Emergency,7,3198.01,Public,No,0-18
+P1037,Sara Patel,27,Male,Wardha,Pediatrics,Healthy,Outpatient,4,57199.24,Self-pay,No,18-35
+P1038,Priya Kulkarni,40,Male,Aurangabad,Pediatrics,Flu,Scheduled,8,23124.73,Self-pay,No,35-50
+P1039,Kabir Sharma,88,Female,Aurangabad,Pediatrics,Asthma,Outpatient,12,83208.57,Private,No,65-100
+P1040,Nisha Mehta,90,Female,Pune,Neurology,Migraine,Outpatient,5,25217.63,Private,No,65-100
+P1041,Dev Kulkarni,14,Male,Mumbai,Neurology,Migraine,Scheduled,1,58607.01,Public,No,0-18
+P1042,Anaya Singh,81,Male,Mumbai,Dermatology,Flu,Outpatient,1,53256.07,Public,Yes,65-100
+P1043,Rahul Rao,9,Male,Nashik,Orthopedics,Arthritis,Emergency,13,38541.57,Self-pay,No,0-18
+P1044,Diya Desai,68,Female,Pune,Pediatrics,Flu,Emergency,2,64857.54,Private,No,65-100
+P1045,Neha Singh,77,Female,Aurangabad,Neurology,Asthma,Scheduled,10,69359.46,Private,No,65-100
+P1046,Arjun Singh,81,Female,Wardha,Orthopedics,Migraine,Outpatient,6,54508.68,Private,No,65-100
+P1047,Ishaan Desai,21,Female,Wardha,Pediatrics,Migraine,Scheduled,12,72412.48,Self-pay,No,18-35
+P1048,Tara Sharma,81,Male,Mumbai,Pediatrics,Healthy,Scheduled,1,93449.5,Private,No,65-100
+P1049,Vivaan Mehta,11,Female,Pune,Pediatrics,Asthma,Outpatient,14,40701.97,Public,No,0-18
+P1050,Rahul Patel,47,Female,Aurangabad,Orthopedics,Arthritis,Outpatient,11,49613.52,Private,No,35-50
+P1051,Ishaan Patel,43,Female,Mumbai,General Medicine,Hypertension,Outpatient,7,2665.93,Private,No,35-50
+P1052,Ishaan Shah,29,Male,Nagpur,Pediatrics,Flu,Emergency,4,75928.67,Self-pay,No,18-35
+P1053,Neha Rao,2,Female,Aurangabad,Dermatology,Asthma,Outpatient,15,50141.51,Private,No,0-18
+P1054,Neha Mehta,70,Male,Pune,Dermatology,Asthma,Scheduled,5,39644.39,Private,No,65-100
+P1055,Sara Rao,31,Female,Pune,Pediatrics,Arthritis,Scheduled,8,10295.73,Self-pay,No,18-35
+P1056,Isha Rao,60,Male,Pune,General Medicine,Migraine,Scheduled,6,84682.88,Public,No,50-65
+P1057,Nisha Kulkarni,37,Female,Pune,Cardiology,Flu,Emergency,4,38433.18,Private,No,35-50
+P1058,Aditya Joshi,34,Male,Pune,General Medicine,Migraine,Emergency,7,65321.38,Public,No,18-35
+P1059,Aarav Patel,80,Male,Wardha,General Medicine,Migraine,Scheduled,3,15466.48,Other,No,65-100
+P1060,Vivaan Patel,9,Male,Nagpur,Pediatrics,Hypertension,Outpatient,1,91404.89,Other,No,0-18
+P1061,Arjun Mehta,67,Male,Aurangabad,Dermatology,Hypertension,Outpatient,5,18184.3,Public,No,65-100
+P1062,Priya Kulkarni,68,Male,Wardha,Pediatrics,Asthma,Emergency,2,20157.18,Public,No,65-100
+P1063,Tara Joshi,45,Male,Aurangabad,Neurology,Healthy,Outpatient,7,81814.9,Public,No,35-50
+P1064,Diya Rao,24,Male,Mumbai,Dermatology,Healthy,Emergency,13,86826.49,Private,No,18-35
+P1065,Nisha Mehta,1,Female,Mumbai,Neurology,Arthritis,Outpatient,3,21335.78,Self-pay,No,0-18
+P1066,Nisha Joshi,85,Male,Aurangabad,Neurology,Arthritis,Scheduled,1,45426.38,Self-pay,No,65-100
+P1067,Diya Joshi,86,Male,Mumbai,Pediatrics,Asthma,Scheduled,2,70081.77,Private,No,65-100
+P1068,Neha Desai,22,Male,Pune,General Medicine,Diabetes,Outpatient,8,83627.2,Self-pay,No,18-35
+P1069,Rahul Shah,3,Female,Wardha,Orthopedics,Hypertension,Scheduled,5,36941.43,Self-pay,No,0-18
+P1070,Kabir Kulkarni,12,Female,Wardha,Orthopedics,Asthma,Outpatient,8,49841.32,Self-pay,No,0-18
+P1071,Maya Sharma,7,Other,Aurangabad,Cardiology,Asthma,Scheduled,1,70850.48,Public,No,0-18
+P1072,Isha Kulkarni,75,Female,Aurangabad,Cardiology,Diabetes,Outpatient,5,69861.21,Public,No,65-100
+P1073,Maya Singh,81,Female,Pune,Cardiology,Diabetes,Scheduled,7,74706.77,Self-pay,Yes,65-100
+P1074,Aarav Sharma,14,Female,Wardha,Cardiology,Hypertension,Emergency,7,49272.695,Private,Yes,0-18
+P1075,Ishaan Shah,68,Female,Aurangabad,General Medicine,Arthritis,Outpatient,9,11281.51,Self-pay,No,65-100
+P1076,Tara Sharma,17,Female,Wardha,General Medicine,Healthy,Scheduled,12,86021.5,Self-pay,No,0-18
+P1077,Dev Sharma,34,Female,Wardha,Dermatology,Arthritis,Scheduled,8,82431.03,Self-pay,No,18-35
+P1078,Arjun Mehta,54,Female,Aurangabad,Cardiology,Migraine,Emergency,13,76122.11,Public,Yes,50-65
+P1079,Rohan Joshi,65,Female,Nashik,Cardiology,Asthma,Emergency,8,10837.14,Public,No,50-65
+P1080,Aditya Rao,79,Female,Pune,Neurology,Asthma,Scheduled,4,20611.15,Private,Yes,65-100
+P1081,Maya Mehta,5,Male,Nashik,Pediatrics,Hypertension,Emergency,4,71026.63,Self-pay,No,0-18
+P1082,Arjun Kulkarni,18,Female,Mumbai,Orthopedics,Arthritis,Outpatient,5,3663.6,Public,No,0-18
+P1083,Arjun Singh,26,Male,Pune,Orthopedics,Migraine,Outpatient,9,93057.5,Private,No,18-35
+P1084,Kabir Patel,28,Male,Pune,Neurology,Hypertension,Outpatient,4,36763.03,Self-pay,Yes,18-35
+P1085,Kabir Shah,90,Female,Wardha,Dermatology,Asthma,Outpatient,14,68755.72,Public,No,65-100
+P1086,Rohan Shah,70,Female,Nagpur,Neurology,Diabetes,Scheduled,8,84487.9,Other,No,65-100
+P1087,Neha Rao,29,Male,Nagpur,Cardiology,Diabetes,Emergency,13,38397.89,Private,No,18-35
+P1088,Priya Kulkarni,88,Male,Wardha,Dermatology,Arthritis,Scheduled,11,31338.89,Self-pay,No,65-100
+P1089,Karan Patel,45,Male,Nagpur,General Medicine,Migraine,Scheduled,6,58417.3,Public,Yes,35-50
+P1090,Dev Joshi,46,Male,Nagpur,Cardiology,Arthritis,Outpatient,4,55822.51,Self-pay,Yes,35-50
+P1091,Dev Patel,40,Male,Pune,Orthopedics,Arthritis,Emergency,12,39754.59,Self-pay,No,35-50
+P1092,Sara Mehta,13,Male,Aurangabad,Dermatology,Healthy,Scheduled,5,57765.94,Private,No,0-18
+P1093,Sara Kulkarni,85,Female,Nashik,Dermatology,Flu,Scheduled,4,88958.16,Private,No,65-100
+P1094,Anaya Desai,2,Male,Pune,General Medicine,Arthritis,Emergency,14,45224.36,Self-pay,No,0-18
+P1095,Vivaan Desai,16,Female,Wardha,Orthopedics,Healthy,Emergency,8,19895.39,Public,Yes,0-18
+P1096,Priya Mehta,21,Male,Wardha,Orthopedics,Migraine,Scheduled,1,49272.695,Public,No,18-35
+P1097,Rahul Desai,26,Male,Pune,Dermatology,Healthy,Emergency,8,38349,Private,Yes,18-35
+P1098,Maya Shah,12,Female,Mumbai,Cardiology,Flu,Emergency,7,13758.66,Public,No,0-18
+P1099,Kabir Patel,2,Male,Pune,Neurology,Arthritis,Scheduled,13,16728.49,Self-pay,No,0-18
+P1100,Kabir Khan,61,Female,Mumbai,Pediatrics,Healthy,Emergency,11,65506.55,Private,No,50-65
+P1101,Meera Khan,88,Male,Pune,Dermatology,Migraine,Scheduled,3,33241.17,Public,No,65-100
+P1102,Sara Mehta,11,Other,Wardha,Cardiology,Flu,Emergency,3,90783,Self-pay,No,0-18
+P1103,Sara Sharma,27,Male,Nagpur,Pediatrics,Diabetes,Emergency,10,24276.3,Private,No,18-35
+P1104,Neha Khan,46,Female,Aurangabad,Orthopedics,Healthy,Scheduled,1,49272.695,Private,No,35-50
+P1105,Isha Rao,84,Male,Wardha,Pediatrics,Arthritis,Outpatient,5,71952.68,Self-pay,No,65-100
+P1106,Isha Rao,63,Male,Nagpur,General Medicine,Flu,Scheduled,3,83876.87,Private,Yes,50-65
+P1107,Neha Kulkarni,69,Male,Nagpur,Cardiology,Migraine,Outpatient,1,27503.6,Public,No,65-100
+P1108,Karan Sharma,53,Male,Pune,General Medicine,Healthy,Scheduled,14,20395.24,Public,No,50-65
+P1109,Diya Shah,38,Male,Pune,Orthopedics,Hypertension,Scheduled,2,18869.13,Self-pay,No,35-50
+P1110,Arjun Khan,18,Male,Nagpur,Dermatology,Hypertension,Scheduled,1,50308.15,Private,No,0-18
+P1111,Rohan Kulkarni,45,Female,Pune,Orthopedics,Migraine,Outpatient,14,45296.96,Public,No,35-50
+P1112,Karan Sharma,73,Male,Pune,Neurology,Flu,Outpatient,3,25757.63,Private,Yes,65-100
+P1113,Karan Desai,3,Female,Mumbai,Dermatology,Flu,Outpatient,13,5723.69,Self-pay,No,0-18
+P1114,Ishaan Joshi,65,Male,Aurangabad,Dermatology,Migraine,Outpatient,1,46519.44,Public,No,50-65
+P1115,Aditya Patel,8,Female,Nashik,Cardiology,Arthritis,Scheduled,3,91197.57,Other,No,0-18
+P1116,Sara Singh,67,Male,Wardha,Dermatology,Migraine,Scheduled,2,62510.55,Public,No,65-100
+P1117,Aarav Rao,75,Male,Nashik,Dermatology,Healthy,Outpatient,11,47829.86,Private,No,65-100
+P1118,Sara Rao,12,Female,Mumbai,Orthopedics,Arthritis,Emergency,10,11849.71,Self-pay,No,0-18
+P1119,Priya Kulkarni,40,Male,Nashik,General Medicine,Asthma,Scheduled,8,25102.79,Public,No,35-50
+P1120,Kabir Mehta,12,Male,Pune,Pediatrics,Healthy,Outpatient,4,29061.36,Private,No,0-18
+P1121,Rohan Joshi,52,Male,Wardha,Orthopedics,Hypertension,Scheduled,2,73009.13,Public,No,50-65
+P1122,Diya Mehta,84,Male,Mumbai,Cardiology,Healthy,Emergency,9,83472.46,Self-pay,No,65-100
+P1123,Rahul Shah,8,Male,Nashik,Dermatology,Diabetes,Scheduled,4,85803.51,Self-pay,No,0-18
+P1124,Neha Kulkarni,36,Male,Aurangabad,Neurology,Asthma,Emergency,9,93557.16,Public,Yes,35-50
+P1125,Neha Shah,88,Female,Nagpur,Dermatology,Flu,Outpatient,11,93351.28,Private,No,65-100
+P1126,Anaya Kulkarni,28,Female,Nashik,Pediatrics,Flu,Outpatient,13,90605.42,Public,Yes,18-35
+P1127,Anaya Desai,12,Female,Nagpur,Orthopedics,Healthy,Emergency,8,8215.37,Public,Yes,0-18
+P1128,Priya Patel,45,Male,Wardha,Cardiology,Flu,Scheduled,1,14383.7,Public,No,35-50
+P1129,Priya Patel,46,Female,Mumbai,Dermatology,Arthritis,Outpatient,5,29967.62,Private,Yes,35-50
+P1130,Anaya Joshi,60,Male,Nagpur,Cardiology,Asthma,Outpatient,13,53195.99,Public,Yes,50-65
+P1131,Neha Patel,29,Male,Aurangabad,Orthopedics,Hypertension,Emergency,8,10567.43,Other,Yes,18-35
+P1132,Isha Khan,87,Female,Nagpur,General Medicine,Hypertension,Scheduled,10,80582.02,Self-pay,No,65-100
+P1133,Maya Joshi,47,Male,Nashik,General Medicine,Asthma,Scheduled,7,59166.7,Public,No,35-50
+P1134,Arjun Desai,26,Male,Pune,General Medicine,Hypertension,Scheduled,3,52211.07,Public,Yes,18-35
+P1135,Rahul Joshi,87,Female,Mumbai,General Medicine,Migraine,Emergency,14,16956.61,Public,No,65-100
+P1136,Isha Shah,84,Female,Aurangabad,Pediatrics,Flu,Emergency,12,25179.39,Private,No,65-100
+P1137,Anaya Khan,45,Female,Nagpur,Neurology,Other,Outpatient,15,16489.17,Private,Yes,35-50
+P1138,Arjun Kulkarni,3,Female,Mumbai,General Medicine,Migraine,Emergency,13,81155.75,Self-pay,Yes,0-18
+P1139,Sara Rao,54,Female,Nashik,Dermatology,Healthy,Emergency,5,56125.3,Self-pay,No,50-65
+P1140,Diya Shah,50,Male,Nagpur,General Medicine,Healthy,Emergency,4,70234.6,Self-pay,No,35-50
+P1141,Isha Kulkarni,14,Female,Nagpur,Pediatrics,Healthy,Emergency,4,29179.07,Public,No,0-18
+P1142,Priya Kulkarni,58,Female,Wardha,Cardiology,Migraine,Emergency,14,36212.12,Private,No,50-65
+P1143,Arjun Khan,76,Male,Mumbai,Pediatrics,Asthma,Scheduled,9,39353.94,Self-pay,Yes,65-100
+P1144,Anaya Joshi,10,Male,Nagpur,Orthopedics,Healthy,Outpatient,7,72561.4,Public,No,0-18
+P1145,Aditya Kulkarni,66,Male,Nashik,General Medicine,Diabetes,Emergency,15,73715,Private,No,65-100
+P1146,Ishaan Sharma,13,Male,Aurangabad,Orthopedics,Asthma,Emergency,10,20837.06,Self-pay,No,0-18
+P1147,Maya Desai,68,Female,Pune,Neurology,Hypertension,Emergency,14,89533.88,Self-pay,No,65-100
+P1148,Aditya Joshi,38,Female,Pune,Cardiology,Flu,Scheduled,15,12781.27,Self-pay,No,35-50
+P1149,Ishaan Kulkarni,1,Other,Nashik,General Medicine,Arthritis,Emergency,2,85287.41,Private,No,0-18
+P1150,Isha Shah,87,Male,Nagpur,Dermatology,Other,Outpatient,6,49272.695,Self-pay,No,65-100
+P1151,Meera Singh,15,Male,Wardha,Cardiology,Diabetes,Scheduled,12,26234.47,Public,No,0-18
+P1152,Aarav Singh,54,Female,Nashik,Orthopedics,Migraine,Outpatient,13,80645.74,Public,No,50-65
+P1153,Aditya Patel,17,Male,Aurangabad,Orthopedics,Migraine,Scheduled,3,18282.51,Self-pay,No,0-18
+P1154,Kabir Joshi,84,Male,Nashik,Orthopedics,Flu,Scheduled,5,40168.6,Public,No,65-100
+P1155,Kabir Patel,67,Female,Pune,General Medicine,Other,Outpatient,9,43561.84,Private,Yes,65-100
